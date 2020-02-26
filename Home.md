@@ -28,3 +28,4 @@ Welcome to the C wiki!
 26. [https://en.wikipedia.org/wiki/Linker_(computing)](https://en.wikipedia.org/wiki/Linker_(computing))
 27. [https://en.wikipedia.org/wiki/Lexical_analysis#Token](https://en.wikipedia.org/wiki/Lexical_analysis#Token)
 28. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
+29. [https://en.wikipedia.org/wiki/Subroutine](https://en.wikipedia.org/wiki/Subroutine)
