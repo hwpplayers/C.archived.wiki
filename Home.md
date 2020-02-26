@@ -27,3 +27,4 @@ Welcome to the C wiki!
 25. [https://en.wikipedia.org/wiki/Object_file](https://en.wikipedia.org/wiki/Object_file)
 26. [https://en.wikipedia.org/wiki/Linker_(computing)](https://en.wikipedia.org/wiki/Linker_(computing))
 27. [https://en.wikipedia.org/wiki/Lexical_analysis#Token](https://en.wikipedia.org/wiki/Lexical_analysis#Token)
+28. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
