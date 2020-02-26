@@ -7,3 +7,4 @@ Welcome to the C wiki!
 5. [https://en.wikipedia.org/wiki/Interpreter_(computing)](https://en.wikipedia.org/wiki/Interpreter_(computing))
 6. [https://en.wikipedia.org/wiki/Free_software](https://en.wikipedia.org/wiki/Free_software)
 7. [https://en.wikipedia.org/wiki/Open_source](https://en.wikipedia.org/wiki/Open_source)
+8. [https://en.wikipedia.org/wiki/GNU_Compiler_Collection](https://en.wikipedia.org/wiki/GNU_Compiler_Collection)
