@@ -20,3 +20,4 @@ Welcome to the C wiki!
 18. [https://en.wikipedia.org/wiki/Unicode](https://en.wikipedia.org/wiki/Unicode)
 19. [https://en.wikipedia.org/wiki/Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal)
 20. [https://en.wikipedia.org/wiki/Octal](https://en.wikipedia.org/wiki/Octal)
+21. [https://en.wikipedia.org/wiki/Central_processing_unit](https://en.wikipedia.org/wiki/Central_processing_unit)
