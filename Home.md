@@ -10,3 +10,4 @@ Welcome to the C wiki!
 8. [https://en.wikipedia.org/wiki/GNU_Compiler_Collection](https://en.wikipedia.org/wiki/GNU_Compiler_Collection)
 9. [https://en.wikipedia.org/wiki/Integrated_development_environment](https://en.wikipedia.org/wiki/Integrated_development_environment)
 10. [https://en.wikipedia.org/wiki/Bit](https://en.wikipedia.org/wiki/Bit)
+11. [https://en.wikipedia.org/wiki/Byte](https://en.wikipedia.org/wiki/Byte)
