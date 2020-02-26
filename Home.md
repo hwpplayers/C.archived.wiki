@@ -25,3 +25,4 @@ Welcome to the C wiki!
 23. [https://en.wikipedia.org/wiki/Disk_storage](https://en.wikipedia.org/wiki/Disk_storage)
 24. [https://en.wikipedia.org/wiki/Programming_language](https://en.wikipedia.org/wiki/Programming_language)
 25. [https://en.wikipedia.org/wiki/Object_file](https://en.wikipedia.org/wiki/Object_file)
+26. [https://en.wikipedia.org/wiki/Linker_(computing)](https://en.wikipedia.org/wiki/Linker_(computing))
