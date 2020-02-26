@@ -21,3 +21,5 @@ Welcome to the C wiki!
 19. [https://en.wikipedia.org/wiki/Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal)
 20. [https://en.wikipedia.org/wiki/Octal](https://en.wikipedia.org/wiki/Octal)
 21. [https://en.wikipedia.org/wiki/Central_processing_unit](https://en.wikipedia.org/wiki/Central_processing_unit)
+22. [https://en.wikipedia.org/wiki/Random-access_memory](https://en.wikipedia.org/wiki/Random-access_memory)
+23. [https://en.wikipedia.org/wiki/Disk_storage](https://en.wikipedia.org/wiki/Disk_storage)
