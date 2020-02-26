@@ -30,3 +30,4 @@ Welcome to the C wiki!
 28. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
 29. [https://en.wikipedia.org/wiki/Subroutine](https://en.wikipedia.org/wiki/Subroutine)
 30. [https://en.wikipedia.org/wiki/Expression_(computer_science)](https://en.wikipedia.org/wiki/Expression_(computer_science))
+31. [https://en.wikipedia.org/wiki/Object_(computer_science)](https://en.wikipedia.org/wiki/Object_(computer_science))
