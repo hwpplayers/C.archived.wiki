@@ -23,3 +23,4 @@ Welcome to the C wiki!
 21. [https://en.wikipedia.org/wiki/Central_processing_unit](https://en.wikipedia.org/wiki/Central_processing_unit)
 22. [https://en.wikipedia.org/wiki/Random-access_memory](https://en.wikipedia.org/wiki/Random-access_memory)
 23. [https://en.wikipedia.org/wiki/Disk_storage](https://en.wikipedia.org/wiki/Disk_storage)
+24. [https://en.wikipedia.org/wiki/Programming_language](https://en.wikipedia.org/wiki/Programming_language)
