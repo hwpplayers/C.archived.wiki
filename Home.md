@@ -11,3 +11,4 @@ Welcome to the C wiki!
 9. [https://en.wikipedia.org/wiki/Integrated_development_environment](https://en.wikipedia.org/wiki/Integrated_development_environment)
 10. [https://en.wikipedia.org/wiki/Bit](https://en.wikipedia.org/wiki/Bit)
 11. [https://en.wikipedia.org/wiki/Byte](https://en.wikipedia.org/wiki/Byte)
+12. [https://en.wikipedia.org/wiki/Integer_(computer_science)](https://en.wikipedia.org/wiki/Integer_(computer_science))
