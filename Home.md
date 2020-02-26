@@ -2,3 +2,4 @@ Welcome to the C wiki!
 
 1. [https://en.wikipedia.org/wiki/Systems_programming](https://en.wikipedia.org/wiki/Systems_programming)
 2. [https://en.wikipedia.org/wiki/Programming_paradigm](https://en.wikipedia.org/wiki/Programming_paradigm) 
+3. [https://en.wikipedia.org/wiki/Translator_(computing)](https://en.wikipedia.org/wiki/Translator_(computing)) 
