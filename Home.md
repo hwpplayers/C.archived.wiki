@@ -4,3 +4,4 @@ Welcome to the C wiki!
 2. [https://en.wikipedia.org/wiki/Programming_paradigm](https://en.wikipedia.org/wiki/Programming_paradigm) 
 3. [https://en.wikipedia.org/wiki/Translator_(computing)](https://en.wikipedia.org/wiki/Translator_(computing)) 
 4. [https://en.wikipedia.org/wiki/Compiler](https://en.wikipedia.org/wiki/Compiler)
+5. [https://en.wikipedia.org/wiki/Interpreter_(computing)](https://en.wikipedia.org/wiki/Interpreter_(computing))
