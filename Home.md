@@ -19,3 +19,4 @@ Welcome to the C wiki!
 17. [https://en.wikipedia.org/wiki/ASCII](https://en.wikipedia.org/wiki/ASCII)
 18. [https://en.wikipedia.org/wiki/Unicode](https://en.wikipedia.org/wiki/Unicode)
 19. [https://en.wikipedia.org/wiki/Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal)
+20. [https://en.wikipedia.org/wiki/Octal](https://en.wikipedia.org/wiki/Octal)
