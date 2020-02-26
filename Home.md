@@ -31,3 +31,4 @@ Welcome to the C wiki!
 29. [https://en.wikipedia.org/wiki/Subroutine](https://en.wikipedia.org/wiki/Subroutine)
 30. [https://en.wikipedia.org/wiki/Expression_(computer_science)](https://en.wikipedia.org/wiki/Expression_(computer_science))
 31. [https://en.wikipedia.org/wiki/Object_(computer_science)](https://en.wikipedia.org/wiki/Object_(computer_science))
+32. [https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science))
