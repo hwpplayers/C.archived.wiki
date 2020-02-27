@@ -36,3 +36,4 @@ Welcome to the C wiki!
 33. [https://en.wikipedia.org/wiki/Return_statement](https://en.wikipedia.org/wiki/Return_statement)
 34. [https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B](https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B)
 35. [https://en.wikipedia.org/wiki/Statement_(computer_science)](https://en.wikipedia.org/wiki/Statement_(computer_science))
+36. [https://en.wikipedia.org/wiki/Control_flow#Loops](https://en.wikipedia.org/wiki/Control_flow#Loops)
