@@ -33,3 +33,4 @@ Welcome to the C wiki!
 31. [https://en.wikipedia.org/wiki/Object_(computer_science)](https://en.wikipedia.org/wiki/Object_(computer_science))
 32. [https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science))
 33. [https://en.wikipedia.org/wiki/Return_statement](https://en.wikipedia.org/wiki/Return_statement)
+34. [https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B](https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B)
