@@ -30,7 +30,9 @@ Welcome to the C wiki!
 28. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
 29. [https://en.wikipedia.org/wiki/Subroutine](https://en.wikipedia.org/wiki/Subroutine)
 30. [https://en.wikipedia.org/wiki/Expression_(computer_science)](https://en.wikipedia.org/wiki/Expression_(computer_science))
-31. [https://en.wikipedia.org/wiki/Object_(computer_science)](https://en.wikipedia.org/wiki/Object_(computer_science))
+31. [https://en.wikipedia.org/wiki/Object_(computer_science)]
+(https://en.wikipedia.org/wiki/Object_(computer_science))
 32. [https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science))
 33. [https://en.wikipedia.org/wiki/Return_statement](https://en.wikipedia.org/wiki/Return_statement)
 34. [https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B](https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B)
+35. [https://en.wikipedia.org/wiki/Statement_(computer_science)](https://en.wikipedia.org/wiki/Statement_(computer_science))
