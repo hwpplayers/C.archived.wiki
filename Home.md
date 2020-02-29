@@ -38,3 +38,4 @@ Welcome to the C wiki!
 36. [https://en.wikipedia.org/wiki/Control_flow#Loops](https://en.wikipedia.org/wiki/Control_flow#Loops)
 37. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
 38. [https://en.wikipedia.org/wiki/Array_data_type](https://en.wikipedia.org/wiki/Array_data_type)
+39. [https://en.wikipedia.org/wiki/Pointer_(computer_programming)](https://en.wikipedia.org/wiki/Pointer_(computer_programming))
