@@ -37,6 +37,7 @@ Welcome to the C wiki!
 35. [https://en.wikipedia.org/wiki/Statement_(computer_science)](https://en.wikipedia.org/wiki/Statement_(computer_science))
 36. [https://en.wikipedia.org/wiki/Control_flow#Loops](https://en.wikipedia.org/wiki/Control_flow#Loops)
 37. [https://en.wikipedia.org/wiki/Preprocessor](https://en.wikipedia.org/wiki/Preprocessor)
+38. [https://en.wikipedia.org/wiki/C_dynamic_memory_allocation](https://en.wikipedia.org/wiki/C_dynamic_memory_allocation)
 38. [https://en.wikipedia.org/wiki/Array_data_type](https://en.wikipedia.org/wiki/Array_data_type)
 39. [https://en.wikipedia.org/wiki/Pointer_(computer_programming)](https://en.wikipedia.org/wiki/Pointer_(computer_programming))
 40. [https://en.wikipedia.org/wiki/Segmentation_fault](https://en.wikipedia.org/wiki/Segmentation_fault)
