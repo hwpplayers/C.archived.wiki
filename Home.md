@@ -41,3 +41,4 @@ Welcome to the C wiki!
 38. [https://en.wikipedia.org/wiki/Array_data_type](https://en.wikipedia.org/wiki/Array_data_type)
 39. [https://en.wikipedia.org/wiki/Pointer_(computer_programming)](https://en.wikipedia.org/wiki/Pointer_(computer_programming))
 40. [https://en.wikipedia.org/wiki/Segmentation_fault](https://en.wikipedia.org/wiki/Segmentation_fault)
+41. [https://en.wikipedia.org/wiki/Data_structure_alignment](https://en.wikipedia.org/wiki/Data_structure_alignment)
