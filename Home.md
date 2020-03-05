@@ -44,3 +44,4 @@ Links
 41. [https://en.wikipedia.org/wiki/Data_structure_alignment](https://en.wikipedia.org/wiki/Data_structure_alignment)
 42. [https://en.wikipedia.org/wiki/Program_optimization](https://en.wikipedia.org/wiki/Program_optimization)
 43. [https://en.cppreference.com/w/cpp/language/cv](https://en.cppreference.com/w/cpp/language/cv)
+44. [https://en.wikipedia.org/wiki/Enumerated_type](https://en.wikipedia.org/wiki/Enumerated_type)
