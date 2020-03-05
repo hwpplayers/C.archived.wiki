@@ -43,3 +43,4 @@ Links
 40. [https://en.wikipedia.org/wiki/Segmentation_fault](https://en.wikipedia.org/wiki/Segmentation_fault)
 41. [https://en.wikipedia.org/wiki/Data_structure_alignment](https://en.wikipedia.org/wiki/Data_structure_alignment)
 42. [https://en.wikipedia.org/wiki/Program_optimization](https://en.wikipedia.org/wiki/Program_optimization)
+43. [https://en.cppreference.com/w/cpp/language/cv](https://en.cppreference.com/w/cpp/language/cv)
